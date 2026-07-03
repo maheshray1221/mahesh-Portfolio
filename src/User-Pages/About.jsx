@@ -47,7 +47,7 @@ export default function About() {
           <div className="hidden md:flex  lg:flex lg:justify-between lg:w-[82%] lg:mt-10 ">
             <div>
               <h1 className="text-5xl text-[#f7fcfa]">
-                5 <span className="text-5xl text-[#ff7160]">+</span>
+                35+ <span className="text-5xl text-[#ff7160]">+</span>
               </h1>
               <p className="text-[#b1bac2] text-2xl">Completed projects</p>
             </div>

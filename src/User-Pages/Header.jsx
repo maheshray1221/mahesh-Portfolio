@@ -12,6 +12,13 @@ export default function Header() {
       document.body.style.overflow = "auto";
     };
   }, [open]);
+
+  function openGmail() {
+    const to = "maheshray0640@gmail.com"; // apna email daal
+    const url = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(to)}`;
+    window.open(url, "_blank");
+  }
+
   return (
     <div>
       <div
@@ -47,10 +54,13 @@ export default function Header() {
               <a href="#about">About</a>
             </li>
             <li>
+              <a href="#Experience">Experience</a>
+            </li>
+            <li>
               <a href="#project">Project</a>
             </li>
             <li className="lg:text-2xl lg:text-white lg:bg-[#fb715e] lg:rounded-[5px] lg:px-4 lg:py-2 lg:mr-5">
-              <a href="#contact">Contact</a>
+              <button onClick={openGmail}>Contact</button>
             </li>
           </ul>
         </div>

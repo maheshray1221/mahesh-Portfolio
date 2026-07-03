@@ -2,9 +2,19 @@ import { useNavigate } from "react-router-dom";
 
 export default function Home() {
   const navigate = useNavigate("");
+  function openGmail() {
+    const to = "maheshray0640@gmail.com"; // apna email daal
+    const url = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(to)}`;
+    window.open(url, "_blank");
+  }
+
+  function openGithub() {
+    const url = "https://github.com/maheshray1221"; // apna GitHub username daal
+    window.open(url, "_blank");
+  }
 
   return (
-    <div className=" w-full flex flex-col items-center min-h-screen lg:justify-between lg:flex lg:flex-row ">
+    <div className=" w-full flex flex-col items-center min-h-180 lg:justify-between lg:flex lg:flex-row ">
       <div className="w-full pt-6  order-2 lg:pt-15 lg:order-1 lg:w-1/2 ">
         <h1 className="text-3xl font-semibold px-10 leading-10 lg:text-6xl text-[#fcffff] lg:mt-0 lg:font-semibold lg:ml-15 lg:leading-25">
           Hello <span className="text-[#ff715b]">&bull;</span>
@@ -19,26 +29,24 @@ export default function Home() {
           Fullstack Developer
         </h1>
         <div className="mt-10 ml-6 lg:mt-0 lg:ml-0">
-          <a
-            onClick={() => navigate("/talkme")}
-            href="#contact"
+          <button
+            onClick={openGmail}
             className=" px-9.5 py-3 text-lg rounded-lg
-          lg:relative lg:top-15 lg:text-2xl bg-[#ff715b] text-[#fcffff] lg:px-6 lg:py-3 
+          lg:relative lg:top-1 lg:text-2xl bg-[#ff715b] text-[#fcffff] lg:px-6 lg:py-3 
                     dark:md:hover:bg-[#121f28] dark:md:hover:text-[#ff715b] border
                     dark:md:hover:border-[#ff715b] lg:mt-15 lg:ml-21"
           >
             Hire Me
-          </a>
-          <a
-            href="/Maheshray-full-stack-resume.pdf"
-            download
+          </button>
+          <button
+            onClick={openGithub}
             className="px-5.5 py-3 text-lg rounded-lg ml-7
-           lg:relative lg:top-15 lg:text-2xl border border-[#ff715b]
+           lg:relative lg:top-1 lg:text-2xl border border-[#ff715b]
                    text-[#ff715b] lg:px-5 lg:py-3 lg:ml-9 lg:dark:md:hover:bg-[#ff715b] 
                    lg:dark:md:hover:text-[#fcffff]"
           >
-            My resume
-          </a>
+            View GitHub
+          </button>
         </div>
       </div>
       <div

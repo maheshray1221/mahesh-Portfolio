@@ -1,11 +1,11 @@
 import About from "./User-Pages/About.jsx";
 import Skill from "./User-Pages/Skill.jsx";
 import Project from "./User-Pages/Project.jsx";
-import Experience from "./User-Pages/Experience.jsx";
 import Contact from "./User-Pages/Contact.jsx";
 import Footer from "./User-Pages/Footer.jsx";
 import Header from "./User-Pages/Header.jsx";
 import Home from "./User-Pages/Home.jsx";
+import ExperienceSection from "./User-Pages/Experience.jsx";
 export default function ClientSide() {
   return (
     <>
@@ -22,12 +22,12 @@ export default function ClientSide() {
         <div id="skill">
           <Skill />
         </div>
+        <div id="Experience">
+          <ExperienceSection />
+        </div>
         <div id="project">
           <Project />
         </div>
-        {/* <div id='experience'>
-                    <Experience />
-                </div> */}
         <div id="contact">
           <Contact />
         </div>
