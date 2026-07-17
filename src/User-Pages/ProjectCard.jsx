@@ -1,51 +1,19 @@
-import { Tune } from "@mui/icons-material";
 import React from "react";
-import { useEffect, useRef } from "react";
+import { useEffect } from "react";
 export default function ProjectCard({
   title,
   description,
   date,
   tech,
-  video,
+  img,
   live,
   github,
 }) {
-  const videoRef = useRef(null);
-  const cardRef = useRef(null);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          videoRef.current.play();
-        } else {
-          videoRef.current.pause();
-        }
-      },
-      { threshold: 0.6 },
-    );
-
-    if (cardRef.current) {
-      observer.observe(cardRef.current);
-    }
-
-    return () => observer.disconnect();
-  }, []);
   return (
     <div className="w-82 h-130 mt-10 rounded-2xl lg:w-110 lg:h-150 border-2 border-gray-600 lg:mt-10">
       <div>
-        <div
-          ref={cardRef}
-          className="h-50 w-82 rounded-2xl lg:h-60 lg:w-110  cursor-pointer"
-        >
-          <video
-            muted
-            loop
-            playsInline
-            className="rounded-2xl"
-            src={video}
-            ref={videoRef}
-          />
+        <div className="h-50 w-81 rounded-2xl lg:h-60 lg:w-110  cursor-pointer">
+          <img className="rounded-xl h-48" src={img} alt={title} />
         </div>
       </div>
       <div className="ml-2 lg:ml-4">
