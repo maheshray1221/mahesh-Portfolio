@@ -13,7 +13,7 @@ const stats = [
 export default function About() {
   return (
     <section id="about" className="bg-[#121f28]">
-      <div className="flex flex-col lg:flex-row min-h-[41vw] pb-12 lg:pb-0">
+      <div className="flex flex-col lg:flex-row min-h-[41vw] pb-2 lg:pb-0">
         {/* Left: focus areas */}
         <div className="flex order-2 mt-15 lg:order-1 lg:w-[50%] lg:mt-[6vw] lg:ml-[5vw] lg:h-[70%]">
           <div className="ml-1 lg:ml-0 relative hidden md:flex flex-col items-center gap-1.5">
