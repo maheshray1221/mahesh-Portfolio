@@ -4,12 +4,27 @@ import React from "react";
 const experiences = [
   {
     id: 1,
+    role: "Data Analyst Intern",
+    company: "The Boring Education",
+    logo: "https://api.dicebear.com/7.x/initials/svg?seed=The%20Boring%20Education&backgroundType=gradientLinear",
+    duration: "Jul 2026 — Nov 2026",
+    location: "Remote",
+    status: "past", // "active" | "past"
+    bullets: [
+      "Automated MIS reports and dashboards in Power BI (DAX) and Tableau for revenue, conversion, retention and AOV, saving 6+ hours a week.",
+      "Consolidated 50K+ records from 4+ sources in SQL, Pandas and Excel, fixing duplicates and missing values to improve reporting accuracy by 25%.",
+      "Analyzed customer trends and cohorts in SQL to answer ad-hoc business questions on retention and campaign performance.",
+      "Presented business insights to stakeholders, who used them in customer retention and campaign targeting decisions.",
+    ],
+  },
+  {
+    id: 2,
     role: "Full Stack Developer Intern",
     company: "Parvati And Sons",
     logo: "https://api.dicebear.com/7.x/initials/svg?seed=Parvati%20And%20Sons&backgroundType=gradientLinear",
-    duration: "Jan 2026 — Present",
+    duration: "Mar 2026 — Aug 2026",
     location: "Remote",
-    status: "active", // "active" | "past"
+    status: "past", // "active" | "past"
     bullets: [
       "Built and shipped full-stack features using Next.js, Node.js and TypeScript in a monorepo, deployed on Vercel + Render",
       "Implemented JWT dual-token auth with httpOnly cookies, securing session handling across the app",
