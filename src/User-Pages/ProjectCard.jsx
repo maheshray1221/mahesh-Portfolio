@@ -13,11 +13,11 @@ export default function ProjectCard({
     <div className="w-82 h-130 mt-10 rounded-2xl lg:w-110 lg:h-150 border-2 border-gray-600 lg:mt-10">
       <div>
         <div className="h-50 w-81 rounded-2xl lg:h-60 lg:w-110  cursor-pointer">
-          <img className="rounded-xl h-48 lg:h-58 lg:w-108 ml-0 lg:ml-2" src={img} alt={title} />
+          <img className="rounded-xl h-48 lg:h-58 lg:w-108 ml-0 lg:ml-1" src={img} alt={title} />
         </div>
       </div>
       <div className="ml-2 lg:ml-4">
-        <h1 className="text-lg font-semibold mt-2 lg:text-2xl lg:mt-4 text-[#fcffff]">
+        <h1 className="text-lg font-semibold mt-1 lg:text-2xl lg:mt-0 text-[#fcffff]">
           {title}
         </h1>
         <p className="text-[#fcffff] text-[1rem] lg:text-lg lg:leading-8">
