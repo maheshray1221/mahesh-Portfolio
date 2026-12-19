@@ -26,7 +26,7 @@ export default function Home() {
           </h1>
         </div>
         <h1 className="text-[2rem] px-9 lg:text-7xl font-bold  text-[#fcffff] lg:font-semibold lg:ml-12 lg:leading-25">
-          Fullstack Developer
+          Data Analyst
         </h1>
         <div className="mt-10 ml-6 lg:mt-0 lg:ml-0">
           <button
